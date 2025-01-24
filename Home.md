@@ -11,9 +11,9 @@
 |              | `aquatentacle.wing`| Wings with an aquatic tentacle theme.            |
 |              | `aquadragon.wing`  | Wings with an aquatic dragon theme.              |
 |              | `butterfly.wing`   | Wings with a butterfly theme.                    |
-|              | `combopk.wing`     | Wings for PK combo mode.                         |
-|              | `combopk1.wing`    | Additional wings for PK combo 1.                 |
-|              | `combopk2.wing`    | Additional wings for PK combo 2.                 |
+|              | `combopk.wing`     | Wings for ComboPk Golden                         |
+|              | `combopk1.wing`    | Wings for ComboPk Blue                           |
+|              | `combopk2.wing`    | Wings for ComboPk Golden Blue                    |
 | **Hats**     | `tv.hats`          | Hat with a TV design.                            |
 |              | `frog.hats`        | Hat with a frog design.                          |
 |              | `melon.hats`       | Hat with a melon design.                         |
