@@ -34,22 +34,22 @@
 ## ✨ Particle Effects
 | **Permission**             | **Deskripsi** |
 |----------------------------|--------------|
-| `particle.portal`          | Efek partikel portal. |
-| `particle.flame`           | Efek partikel api. |
-| `particle.explode`         | Efek partikel ledakan. |
-| `particle.entityflame`     | Efek partikel api pada entity. |
-| `particle.water`           | Efek partikel air. |
-| `particle.waterdrip`       | Efek partikel tetesan air. |
-| `particle.lava`            | Efek partikel lava. |
-| `particle.lavadrip`        | Efek partikel tetesan lava. |
-| `particle.heart`           | Efek partikel hati. |
-| `particle.angryvillager`   | Efek partikel villager marah. |
-| `particle.happyvillager`   | Efek partikel villager bahagia. |
-| `particle.critical`        | Efek partikel serangan kritis. |
-| `particle.enchanttable`    | Efek partikel meja enchanting. |
-| `particle.ink`             | Efek partikel tinta. |
-| `particle.spore`           | Efek partikel spora. |
-| `particle.smoke`           | Efek partikel asap. |
-| `particle.snowball`        | Efek partikel bola salju. |
-| `particle.redstone`        | Efek partikel redstone. |
-| `particle.floatingtxt`     | Efek partikel teks mengambang. |
+| `simpleclothes.portal`          | Efek partikel portal. |
+| `simpleclothes.flame`           | Efek partikel api. |
+| `simpleclothes.explode`         | Efek partikel ledakan. |
+| `simpleclothes.entityflame`     | Efek partikel api pada entity. |
+| `simpleclothes.water`           | Efek partikel air. |
+| `simpleclothes.waterdrip`       | Efek partikel tetesan air. |
+| `simpleclothes.lava`            | Efek partikel lava. |
+| `simpleclothes.lavadrip`        | Efek partikel tetesan lava. |
+| `simpleclothes.heart`           | Efek partikel hati. |
+| `simpleclothes.angryvillager`   | Efek partikel villager marah. |
+| `simpleclothes.happyvillager`   | Efek partikel villager bahagia. |
+| `simpleclothes.critical`        | Efek partikel serangan kritis. |
+| `simpleclothes.enchanttable`    | Efek partikel meja enchanting. |
+| `simpleclothes.ink`             | Efek partikel tinta. |
+| `simpleclothes.spore`           | Efek partikel spora. |
+| `simpleclothes.smoke`           | Efek partikel asap. |
+| `simpleclothes.snowball`        | Efek partikel bola salju. |
+| `simpleclothes.redstone`        | Efek partikel redstone. |
+| `simpleclothes.floatingtxt`     | Efek partikel teks mengambang. |
